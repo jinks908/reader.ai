@@ -1,0 +1,118 @@
+# Style and narration — Jane Eyre
+
+## Narration
+- First-person retrospective. Dual perspective: child's feelings rendered intensely, adult narrator interprets ("I can now conjecture readily that this streak of light was ... a lantern," L104; "now ... I see it clearly," L101).
+- Direct address to the reader: "Let the reader add, to complete the picture" (L405). (Track the famous "Reader" addresses.)
+- Apostrophe to characters: "Yes, Mrs. Reed, to you I owe..." (L138).
+- Reliability: frank about her own faults (class prejudice L208, vengeance L321) and about memory limits ("I remember but little of the journey," L370). Mostly reliable but emotionally partisan; adult voice tempers childish judgments (fairer to Mrs. Reed at L103).
+- Reader addresses: "True, reader" (L668); "in those days, reader" (L744).
+- Selective autobiography: "this is not to be a regular autobiography ... I now pass a space of eight years almost in silence" (L722). Narrative proportion: ten chapters for ~10 years of childhood, one paragraph for eight.
+- Retrospective anchors: "I remember it now" (L589); tablet 15 years later (L718).
+- Restraint: Helen's death narrated with sudden understatement, the dash before "dead" (L717).
+- Theatrical frame and present tense: "you must fancy you see a room in the George Inn" (L810); "Reader, though I look comfortably accommodated" (L811).
+- Ironic deflation of Gothic: "oh, romantic reader, forgive me for telling the plain truth!" — Grace's pot of porter (L943); "any apparition less romantic" (L929).
+- Defiant candour: "I am not writing to flatter parental egotism, to echo cant, or prop up humbug" (L939); "Anybody may blame me who likes" (L940); "Who blames me?" (L941).
+- Polemical digression on women (L942) — narrator steps out of story.
+- "No, reader" (L1284) — the reader addressed at moments of confession.
+- Jane's reasoning about Grace (L1368–1369) shows narrator withholding hindsight: the retrospective narrator presents her past self's wrong conjectures without correction (dramatic suspense).
+- Switch into present tense at the drawing-room scene: "At last coffee is brought in ... I sit in the shade" (L1497 ff.) — immediacy of remembered emotion. "it will out!" (L1485). "You are not to suppose, reader" (L1490).
+- Jane as watcher from concealment: window-curtain, shadow (L1444, L1497, L1511) — echoes the window-seat of Ch. I.
+- Retrospective emotion: "something even of the feeling roused by the spectacle returns in memory at this moment" (L1600); "I have told you, reader" (L1601); "Pardon the seeming paradox" (L1602).
+- Jane's analysis of Blanche (L1602–1608): extended moral-psychological essay — Jane as judge of character.
+- Disguise scene: reader shares Jane's misreading, but clues (voice, smooth hand, ring) are seeded; narrator confesses later she suspected masquerade (L1780).
+- Prolepsis disposing of minor characters: "As I shall not have occasion to refer either to her or her sister again ... Eliza ... is at this day superior of the convent" (L2204) — confirms narrating present is years later.
+- Present tense again at the meeting at the stile (L2213–2216).
+- Self-correction/candour: "Of course, I lied" (L2151).
+- Present tense in the orchard (L2242–2246) before the proposal — heightened recollection.
+- Narrator's hindsight flicker: "if I had loved him less I should have thought his accent and look of exultation savage" (L2351).
+- Correcting the lover's view: "I had green eyes, reader; but you must excuse the mistake" (L2371).
+- Indirect speech for comic sparring (L2566–2575) — reported dialogue in third person.
+- Withheld information/suspense: "Stay till he comes, reader; and, when I disclose my secret to him, you shall share the confidence" (L2586).
+- Third-person self-reference in crisis: "Jane Eyre, who had been an ardent, expectant woman—almost a bride, was a cold, solitary girl again" (L2783).
+- "NOW, I THOUGHT" (L2780) — typographic emphasis.
+- "Reader, I forgave him" (L2799); "reader, I walked back" (L2935); "Gentle reader, may you never feel what I then felt!" (L2952).
+- Long embedded first-person narrative by Rochester (L2851–2895) — his story told in his own voice; partisan (his account of Bertha is the only one given).
+- Present tense resumes at Whitcross (L2956–2957) — crisis recalled vividly.
+- Reader addresses at the nadir: "Reader, it is not pleasant to dwell on these details ... Let me condense now. I am sick of the subject" (L3002); "Do not ask me, reader" (L3005); "This is a gentle delineation, is it not, reader?" (L3183).
+- Anticipatory knowledge: "At a later day, I knew the language and the book" (L3022).
+- Jane as watcher through a window (L3018–3020) — echo of window motif.
+- Present tense at Morton cottage (L3305–3306).
+- Narratorial digression on literature and the present age ("the readers of our era are less favoured," L3377) — rare authorial intrusion about the narrating present.
+- "reader, to tell you all" (L3362).
+- Jane's story retold in the third person by St. John (L3475–3477) — the narrative recapitulated from outside.
+- "I cannot expect the reader to have the same intuitive perception, so I must repeat his explanation" (L3535); "It is a fine thing, reader" (L3500).
+- Summary to close a plot line: "I need not narrate in detail the further struggles" (L3578).
+- Retrospective comparison from the narrating present: "since those days I have seen paysannes and Bauerinnen" (L3583) — implies later travel on the Continent.
+- "Perhaps you think I had forgotten Mr. Rochester, reader ... Not for a moment" (L3655); "I will not swear, reader, that there was not something of repressed sarcasm" (L3713).
+- Self-analysis: "I know no medium ... between absolute submission and determined revolt" (L3665).
+- Retrospective judgment: "So I think at this hour, when I look back to the crisis through the quiet medium of time: I was unconscious of folly at the instant" (L3829). "whether what followed was the effect of excitement the reader shall judge" (L3833).
+- "Hear an illustration, reader" — embedded parable of the lover and the dead mistress before revealing the ruin (L3869–3871): suspense via analogy.
+- News delivered through a garrulous secondary narrator (the innkeeper) who doesn't know he's talking to "Miss Eyre"; dramatic irony (L3893–3897).
+- "Reader, I married him." (L4192) — the most famous reader-address; active voice: Jane as agent.
+- Epilogue in summary mode: the narrating present is "ten years" after the marriage (L4204); forecasts St. John's death (L4213).
+- The novel ends with St. John's voice, not Jane's (L4214) — a much-discussed choice. [Interpretive: frames Jane's earthly happiness against St. John's heavenly one.]
+- "You have not quite forgotten little Adele, have you, reader?" (L4202). "Reader, do you think I feared him?" (L3938).
+
+## Voice and techniques
+- Opening in medias res with weather (L26).
+- Pictorial imagination: ekphrasis of Bewick vignettes (L38–42) — miniature emblems of the coming story.
+- Emblematic metaphor: heath fire (L320), poisoned wine (L321), "black pillar" (L248).
+- Gothic register: red-room, ghost-light, fainting (Ch. II).
+- Satire: Brocklehurst's dialogue (L259–296).
+- Inserted songs/ballads (L142–163).
+- Capitals for emphasis in this edition (OUT, WHY, BOOK, MUST, TRUTH, YOU) — render original italics.
+- Biblical diction ("Ere," "fain") and allusion.
+- Interior monologue/soliloquy as dialogue with self: the advertisement scheme arrives as a question-and-answer with an inner voice, "A kind fairy ... dropped the required suggestion" (L738–741).
+- Biblical allusion: Felix (L498), Eutychus (L542), Bethesda (L586), phylactery (L650), Solomon (L653), "outside of the cup and platter" (L563).
+- Pathetic fallacy / seasonal contrast: Lowood in winter vs spring; spring beauty set against pestilence (L664).
+- Painterly analogy: horse's noise effacing the soundscape "as, in a picture, the solid mass of a crag ... efface the aerial distance" (L949). New face "like a new picture introduced to the gallery of memory" (L991).
+- Gothic suspense built and undercut: laugh at "high noon" (L928).
+- French dialogue rendered in French or in translation (Adèle).
+- Ekphrasis again (Ch. XIII L1114–1116): Jane's paintings described in detail by the narrator, "I will tell you, reader, what they are" (L1113); Milton quotation for Death (L1116).
+- Dialogue as sparring/duel: rapid exchanges, Rochester's "Humph!" and "Humbug!", Jane's terse replies; dialogue carries character.
+- Rochester's speech: allusive, metaphoric (India-rubber, bilge water, wild honey, angel of light, Medes and Persians), sudden shifts of mood.
+- French passages untranslated (Adèle).
+- Allegorical self-trial: Memory, Reason, "Arraigned at my own bar," sentence pronounced (L1406–1411); self-address in second person, "YOU ... Poor stupid dupe!" (L1408).
+- Rochester's narrative-within-narrative (Céline) interrupted by his own digressions and by Adèle (L1264–1277).
+- Social satire of the gentry through their own dialogue (governess talk, L1514–1533).
+- Historical allusions: Rizzio, Mary Queen of Scots, Bothwell (L1538–1541); Byronic "Corsair" (L1547).
+- Biblical tableau and Shakespeare (Lear "Off, ye lendings!" L1769; Macbeth earlier).
+- "still small voice" (1 Kings 19) in the brow's speech (L1762).
+- Gothic set-piece: the scream (L1831–1838), the locked vigil, flickering candlelight on carved apostles (L1879–1880) — sustained suspense via rhetorical questions (L1882–1883).
+- Rochester's "hypothetical case" (L1977): confession in the second person/conditional — a disguised narrative within the narrative (cf. his gipsy disguise).
+- Suspended revelation marked by nature: birds and leaves "catch the suspended revelation" (L1983); "no gentle Ariel" (L1978).
+- Foils: Eliza and Georgiana as paired extremes (L2156–2159) — Jane's synthesis of feeling and judgment.
+- Sunset "as if there was a fire lit, an altar burning" (L2210).
+- Pathetic fallacy at its strongest: Midsummer serenity → storm and lightning splitting the chestnut (L2352–2358).
+- Climactic speech in parallel rhetorical questions and biblical cadence (L2305).
+- Inserted lyric: Rochester's song "The truest love that ever heart" (L2517–2564), ballad stanzas foreshadowing "Disasters," "vengeance," "Hate," "Right, bar approach."
+- Mythic and biblical allusion: Danaë, Ahasuerus (Esther), Eve, Hercules/Samson, suttee.
+- Dreams as prophecy (L2641–2649) — later events may echo.
+- Biblical diction at the climax: plague of the first-born (L2783); Psalm 22 "Be not far from me" (L2785); Psalm 69 "the waters came into my soul" (L2786).
+- Courtroom/legal register in the church (Briggs's document, L2737).
+- Psychomachia: Conscience vs Passion personified (L2792–2794); Feeling vs indomitable reply (L2920–2921).
+- Visionary dream with the red-room light → maternal moon (L2940–2942): structural echo of Ch. II.
+- Scaffold simile for the flight (L2950).
+- Northern dialect for Hannah ("I knawn't," "childer," "t' pig").
+- German quotations untranslated (L3023).
+- Foil structure: St. John/Rosamond mirrors Jane/Rochester — renunciation of passion; but St. John renounces from ambition and reason, Jane from principle while loving.
+- Comic-mystery hook: the torn slip (L3425–3429), deliberately left unexplained.
+- Coincidence-plot resolution: the Rivers are cousins; the Rochester–Mason–Eyre chain (Madeira) links all.
+- Structural parallel: second proposal in a wild natural setting (glen/rock) mirrors the first (orchard/chestnut); both suitors claim Jane as "mine" and invoke God.
+- Biblical allusion: Macedonian call (Acts 16) (L3683); Demas (L3693); Rock of Ages (L3689); hand to the plough (L3706).
+- The telepathic call: the novel's most overtly supernatural event, framed by Jane as natural ("no miracle") (L3842).
+- Dream-fulfilment: Thornfield ruin matches the dream of Ch. XXV (L2649 → L3872).
+- Comic, teasing register returns in the reunion (Nebuchadnezzar, brownie, jealousy of St. John) — Jane "rehumanising" Rochester (L4000).
+- Structural symmetry: proposal 2 echoes proposal 1 (outdoors, natural setting), with roles reversed (L4140–4149 vs L2326–2345). Chestnut image recalled (L4135).
+- Biblical closure: Revelation 22:20.
+
+## Structure (summary of parts, by setting)
+- **Gateshead** (Ch. I–IV): childhood oppression.
+- **Lowood** (Ch. V–X): education, Helen, Temple; 8-year gap.
+- **Thornfield** (Ch. XI–XXVII, with Gateshead interlude XXI–XXII): love, mystery, wedding, revelation, flight.
+- **Whitcross / Moor House / Morton** (Ch. XXVIII–XXXV): destitution, kin, legacy, St. John.
+- **Thornfield ruin → Ferndean** (Ch. XXXVI–XXXVIII): return, reunion, marriage, epilogue.
+(The original 1847 edition was in three volumes: Vol. I ends with Ch. XV [the fire], Vol. II with Ch. XXVI [the wedding stopped] — outside knowledge, not marked in this edition.)
+
+## Structure
+- 38 chapters; original 3-volume division not marked here. Ch. I–IV Gateshead; Lowood begins Ch. V.
